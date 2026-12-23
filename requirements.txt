@@ -1,0 +1,10 @@
+# tiresias - dependencies
+# install with:  pip install -r requirements.txt
+
+# --- required ---
+requests>=2.25          # HTTP engine behind every request / oracle check
+
+# --- optional ---
+PySocks>=1.7.1          # only if you route through a SOCKS proxy (e.g. a SOCKS
+                        # pivot/chisel), so requests can use socks5://... proxies.
+                        # Not needed for plain HTTP/HTTPS (e.g. Burp) proxies.
